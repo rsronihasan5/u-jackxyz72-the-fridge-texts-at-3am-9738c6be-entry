@@ -66,8 +66,14 @@ One-note horror; no relatable owner habit and the twist arrives without a scene 
 
 Meta game framing feels padded and generic; weakest final clause of the set.
 
+## 11. 8.0/10 — 101 chars (revision-pass addition)
+
+> Third visit tonight. The leftovers have started a group chat about you, and the yoghurt just left it.
+
+Added in a later revision pass to challenge the winner. The group-chat image is fresh and the yoghurt leaving is a clean final beat, but the owner only "visits" — there is no sniffing-the-milk ritual for the reader to recognise themselves in, so it stays below the chosen line.
+
 ## Originality check
 
-All ten lines were written from scratch for this entry. The chosen line uses
+All lines were written from scratch for this entry. The chosen line uses
 no brand names, trademarks, song lyrics, or quoted material, and does not
 reuse a known joke skeleton verbatim.
